@@ -20,8 +20,8 @@ def to_markdown(text):
   text = text.replace('•', '  *')
   return Markdown(textwrap.indent(text, '> ', predicate=lambda _: True))
 
-os.getenv("GOOGLE_API_KEY")
-genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
+os.getenv("AIzaSyC3IWoW_QvQ1WJRpZCHVZhH9sSL4475-4E")
+genai.configure(api_key=os.getenv("AIzaSyC3IWoW_QvQ1WJRpZCHVZhH9sSL4475-4E"))
 
 ## Function to load OpenAI model and get respones
 
@@ -48,3 +48,7 @@ if submit:
     response=get_gemini_response(input)
     st.subheader("The Response is")
     st.write(response)
+
+    
+
+
